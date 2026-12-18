@@ -1,0 +1,53 @@
+{
+  "name": "free-contractor-invoice-templates",
+  "version": "1.0.0",
+  "description": "Zero-dependency offline HTML/CSS contractor invoice & estimate templates with strict integer-cent math, RFC-4180 CSV/JSON CLI, and print-grade US Letter/A4 stylesheets.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./money": "./src/money.js",
+    "./validate": "./src/validate.js",
+    "./csv": "./src/csv.js",
+    "./presets": "./src/presets.js",
+    "./render": "./src/render.js",
+    "./cli": "./src/cli.js"
+  },
+  "bin": {
+    "contractor-invoice": "./bin/contractor-invoice.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "invoice-template",
+    "contractor-invoice",
+    "html-invoice",
+    "estimate-template",
+    "print-css",
+    "zero-dependency",
+    "freelance-invoice"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "generate:examples": "node scripts/generate-examples.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}

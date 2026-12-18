@@ -1,0 +1,68 @@
+{
+  "preset": "plumbing",
+  "type": "invoice",
+  "pageSize": "letter",
+  "stamp": "none",
+  "currencySymbol": "$",
+  "invoiceNumber": "INV-2026-2048",
+  "issueDate": "2026-04-18",
+  "dueDate": "2026-05-02",
+  "jobNumber": "JOB-441",
+  "projectTitle": "Kitchen Sink P-Trap Replacement & Garbage Disposal Install",
+  "business": {
+    "name": "Riverbend Plumbing & Drain LLC",
+    "trade": "Residential Service Plumbing",
+    "license": "OR CCB #239104 · Licensed & Insured",
+    "address": "412 Mill Creek Rd\nEugene, OR 97401",
+    "phone": "(541) 555-0190",
+    "email": "billing@riverbendplumbing.example"
+  },
+  "client": {
+    "name": "Claire Nguyen",
+    "company": "Nguyen Residence",
+    "address": "118 Oak Meadow Lane\nEugene, OR 97405",
+    "phone": "(541) 555-0122",
+    "email": "claire.nguyen@residence.example"
+  },
+  "items": [
+    {
+      "description": "Service Plumber Labor — Removal, Flange Seal & Leak Check",
+      "quantity": 1.5,
+      "unit": "hr",
+      "unitPrice": "120.00",
+      "taxable": true,
+      "lineTotal": "180.00"
+    },
+    {
+      "description": "1-1/2\" Tubular Polypropylene P-Trap & Slip-Joint Gasket Kit",
+      "quantity": 3,
+      "unit": "ea",
+      "unitPrice": "19.99",
+      "taxable": true,
+      "lineTotal": "59.97"
+    },
+    {
+      "description": "Diagnostic Pressure & Drain Flow Inspection Fee",
+      "quantity": 1,
+      "unit": "flat",
+      "unitPrice": "85.00",
+      "taxable": false,
+      "lineTotal": "85.00"
+    }
+  ],
+  "taxRate": 8.25,
+  "depositPercent": 50,
+  "subtotal": "324.97",
+  "tax": "19.80",
+  "total": "344.77",
+  "deposit": "172.39",
+  "balanceDue": "172.38",
+  "payment": {
+    "venmo": "@RiverbendPlumbing",
+    "zelle": "billing@riverbendplumbing.example",
+    "checkPayableTo": "Riverbend Plumbing & Drain LLC",
+    "instructions": "Please include INV-2026-2048 in the payment memo."
+  },
+  "notes": "Tested under continuous flow for 15 minutes with zero weeping at slip joints.",
+  "terms": "1-year workmanship warranty on labor. Net 14 payment terms."
+}
